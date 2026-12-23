@@ -455,15 +455,4 @@ Notebooks automatically resolve paths from **Google Colab Drive** (`/content/dri
 
 ---
 
-## 📚 References
 
-- **Fayyad, U., Piatetsky-Shapiro, G., & Smyth, P. (1996).** *From Data Mining to Knowledge Discovery in Databases.* AI Magazine, 17(3), 37–54.
-- **Ester, M., Kriegel, H.-P., Sander, J., & Xu, X. (1996).** *A Density-Based Algorithm for Discovering Clusters in Large Spatial Databases with Noise (DBSCAN).* KDD-96, 226–231.
-- **ECMWF / Copernicus Climate Data Store.** [ERA5-Land Monthly Averaged Reanalysis from 1950 to Present](https://cds.climate.copernicus.eu/datasets/reanalysis-era5-land-monthly-means) & [ERA5 Documentation](https://confluence.ecmwf.int/display/CKB/ERA5).
-- **CF Conventions.** [Climate and Forecast Metadata Conventions v1.7](https://cfconventions.org/Data/cf-conventions/cf-conventions-1.7/cf-conventions.html).
-- **SimpleMaps / Algeria GeoJSON.** [Algeria Geographic Boundaries](https://simplemaps.com/gis/country/dz) (local file [`dz.json`](dz.json)).
-- **DAMA International (2017) & ISO/IEC 25012.** Data quality frameworks underlying the **CACTUV** evaluation.
-- **RAPIDS cuML.** [GPU-Accelerated Machine Learning](https://docs.rapids.ai/api/cuml/stable/).
-- **Optuna.** Akiba, T. et al. (2019). *Optuna: A Next-generation Hyperparameter Optimization Framework.* KDD 2019.
-- **PyTorch.** Paszke, A. et al. (2019). *PyTorch: An Imperative Style, High-Performance Deep Learning Library.* NeurIPS 2019.
-- **Chawla, N. V. et al. (2002).** *SMOTE: Synthetic Minority Over-sampling Technique.* JAIR, 16, 321–357.
